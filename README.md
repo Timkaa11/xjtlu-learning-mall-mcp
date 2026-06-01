@@ -6,7 +6,7 @@ Ask things like:
 - *"What assignments are due this week?"*
 - *"Show me my grades for MTH002"*
 - *"Any upcoming quizzes?"*
-- *"What's in my supply chain course?"*
+- *"What's in my clt course?"*
 
 ---
 
@@ -103,7 +103,7 @@ Replace `/path/to/` with your actual path, e.g. `/Users/yourname/learningmall-mc
 
 ## Built by
 
-[Tamerlan Yakubov](https://github.com/YOUR_USERNAME) — XJTLU Intelligent Supply Chain Management student
+[timmy boi](https://github.com/Timkaa11) — XJTLU student
 
 ---
 
